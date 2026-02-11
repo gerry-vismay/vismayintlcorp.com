@@ -28,7 +28,7 @@ function CareerDepartmentSection() {
               <li>Livestreamer</li>
               <li>General Manager (Paragon)</li>
               <li>Accounting Supervisor</li>
-              <li>Key Accounts Manager</li>
+              <li>Key Accounts_Manager</li>
             </ul>
           </div>
           <div className="flex items-center md:flex-row flex-col gap-4 text-xs md:text-base">
@@ -68,7 +68,7 @@ function CareerDepartmentSection() {
           </div>
         </div>
         <div className="order-0 xl:order-1 h-[336px] md:h-[636px] w-[328px] md:w-[628px] bg-[#0872d7] flex items-center justify-center rounded-[3px]">
-          <div >
+          <div>
             <img
               src={HRDepartmentLogo}
               alt="HR Department"

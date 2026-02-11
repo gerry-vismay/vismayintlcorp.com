@@ -70,13 +70,13 @@ function Footer() {
                 </div>
               </div>
               <li className="font-[700] text-[#fff] bold text-[20px] ">
-                About Us
+                <a href="/whoweare">About Us</a>
               </li>
               <li className="font-[700] text-[#fff] bold text-[20px] ">
-                Careers
+                <a href="/careers">Careers</a>
               </li>
               <li className="font-[700] text-[#fff] bold text-[20px] ">
-                Our Brands
+                <a href="/ourbrands">Our Brands</a>
               </li>
             </ul>
           </div>

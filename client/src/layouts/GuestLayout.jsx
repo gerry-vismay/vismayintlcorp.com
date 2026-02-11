@@ -6,7 +6,7 @@ const GuestLayout = () => {
   return (
     <>
       <NavBar />
-      <main className="min-h-screen">
+      <main>
         <Outlet />
       </main>
       <Footer />

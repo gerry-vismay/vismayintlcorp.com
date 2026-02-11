@@ -1,7 +1,6 @@
 import CareersBanner from "../assets/images/banner/CAREERS.webp";
 import CareerDepartmentSection from "../components/career/CareerDepartmentSection";
-
-import Banner from "../components/banner/Banner";
+import Banner from "../Components/banner/Banner";
 
 function Careers() {
   return (

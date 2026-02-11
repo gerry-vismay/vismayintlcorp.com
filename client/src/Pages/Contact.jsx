@@ -1,9 +1,9 @@
-import React, { useEffect, useState } from "react";
+import { useState } from "react";
 import emailjs from "emailjs-com";
 
 import ContactUsBanner from "../assets/images/banner/CONTACT_US.webp";
 
-import Banner from "../components/banner/Banner";
+import Banner from "../Components/banner/Banner";
 import GoogleMap from "../components/google-map/GoogleMap";
 
 const Contact = () => {
@@ -31,7 +31,7 @@ const Contact = () => {
         "service_bkumtmv",
         "template_t9adb01",
         formData,
-        "xXsOPEA8qL1jao7Rr"
+        "xXsOPEA8qL1jao7Rr",
       )
       .then(
         (result) => {
@@ -49,7 +49,7 @@ const Contact = () => {
         (error) => {
           console.error("Error sending email:", error.text);
           setError("Something went wrong. Please try again.");
-        }
+        },
       );
 
     setTimeout(() => {
@@ -188,7 +188,7 @@ const Contact = () => {
 
               {/* Center Textarea */}
               <p className="text-xs md:text-base font-normal mb-20">
-                Let's Chat!
+                Let&apos;s Chat!
               </p>
 
               {/* Send Button */}

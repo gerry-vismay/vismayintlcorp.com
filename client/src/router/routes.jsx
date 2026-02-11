@@ -1,5 +1,4 @@
-import React from "react";
-import { createBrowserRouter, Navigate } from "react-router-dom";
+import { createBrowserRouter } from "react-router-dom";
 
 // Layouts
 import GuestLayout from "../layouts/GuestLayout.jsx";
@@ -21,7 +20,7 @@ import RequireAuth from "../components/auth/RequireAuth.jsx";
 import AddContent from "../Pages/admin/AddContent.jsx";
 
 // Auth check (you may want to move this to context or a hook later)
-const isLoggedIn = !!localStorage.getItem("token");
+// const isLoggedIn = !!localStorage.getItem("token");
 
 const routes = createBrowserRouter(
   [
@@ -96,7 +95,7 @@ const routes = createBrowserRouter(
       v7_relativeSplatPath: true,
       v7_startTransition: true,
     },
-  }
+  },
 );
 
 export default routes;

@@ -1,21 +1,18 @@
-import React from "react";
-
-const Banner = ({ img, mobile, alt, className = "", link }) => {
+const Banner = ({ img }) => {
   return (
-    <div className={`${className}`}>
-      <a href={link}>
-        <picture className=" ">
-          <source media="(min-width: 768px)" srcset={mobile}></source>
-          <img src={img} alt={alt} className={`h-full w-full object-cover `} />
-        </picture>
-        {/* <div className="lg:hidden block ">
-          <img
-            src={mobileImage}
-            alt=""
-            className={`h-full w-full object-cover `}
-          />
-        </div> */}
-      </a>
+    <div>
+      <picture>
+        {/* Desktop image */}
+        <img
+          src={img}
+          loading="eager"
+          fetchpriority="high"
+          width="1600"
+          height="600"
+          className="w-full h-full object-cover"
+          type="image/webp"
+        />
+      </picture>
     </div>
   );
 };
